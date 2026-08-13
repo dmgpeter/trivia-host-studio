@@ -1,0 +1,6 @@
+{
+  "name": "AI Trivia Host Studio",
+  "description": "An interactive trivia game app featuring dynamic AI hosts with distinct personalities, real-time voice, search-grounded questions, and text-to-speech commentary.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
